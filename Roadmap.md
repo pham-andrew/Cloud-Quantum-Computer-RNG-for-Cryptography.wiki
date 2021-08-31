@@ -6,8 +6,6 @@
 
 4. analysis
 
-5. further experiments?
+5. further experiments / limitations?
 
-6. limitations?
-
-7. thesis writing
+6. thesis writing
